@@ -4,17 +4,22 @@
     <meta charset="UTF-8">
     <title>المنصة الإلكترونية لوحدة القياس والتقويم</title>
 
-    <!-- البيانات اللي بتظهر في معاينة الواتساب -->
+    <!-- البيانات التي تظهر في معاينة الواتساب -->
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://busalex2026.github.io/">
     <meta property="og:title" content="المنصة الإلكترونية لوحدة القياس والتقويم">
     <meta property="og:description" content="المنصة الإلكترونية لوحدة القياس والتقويم - كلية الاعمال">
-    <meta property="og:image" content="https://رابط-موقعك-المختصر/logo.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://busalex2026.github.io/logo_unit.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1039">
+    <meta property="og:image:height" content="1200">
 
-    <!-- التحويل بالجافاسكريبت فقط -->
+    <!-- تحويل فوري مع الحفاظ على أي صفحة فرعية في الرابط -->
     <script>
-      window.location.replace("https://bus-alex.streamlit.app/?embed=true");
+      const params = new URLSearchParams(window.location.search);
+      params.delete("v");
+      params.set("embed", "true");
+      window.location.replace("https://bus-alex.streamlit.app/?" + params.toString());
     </script>
   </head>
   <body>
